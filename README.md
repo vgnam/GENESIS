@@ -6,6 +6,10 @@
 
 **Accepted at the NeurIPS 2026 Workshop on Machine Learning and Operations Research (ML × OR)**
 
+[![OpenReview: PDF](https://img.shields.io/badge/OpenReview-PDF-b31b1b?labelColor=555555)](https://openreview.net/pdf?id=LWps0RvENH)
+![NeurIPS 2026: ML × OR](https://img.shields.io/badge/NeurIPS_2026-ML_%C3%97_OR-7e57c2?labelColor=555555)
+![Python: 3.11](https://img.shields.io/badge/Python-3.11-3776ab?labelColor=555555&logo=python&logoColor=white)
+
 </div>
 
 ## News
